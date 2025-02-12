@@ -10,6 +10,6 @@ Based on these two driving factors, I could largely categorize all categorical f
 2. there are one or two categories that stand out in its impact and magnitude (as per distribution) ex: MSZoning, PoolQC etc.
 3. all categories have a significantly differing impact on house prices ex: Neighbourhood, MSSubClass
 
-While features in the first bucket are dropped, the ones in the second and third buckets are systematically clubbed to utilize the differing impact they have on the house prices. This kind of clubbing of categories not only helps in strengthening the underlying relationship between the feature and house prices, but also helps with reducing its cardinality. This way, we are making sure to reduce the dimensionality without neglecting to capture important patterns and relationships.
+While features in the first bucket are dropped, the ones in the second and third buckets are systematically clubbed to utilize the differing impact they have on the house prices. This kind of clubbing of categories not only helps in strengthening the underlying relationship between the feature and house prices, but also helps with reducing its cardinality. This way, we are making sure to reduce the dimensionality without neglecting to capture important patterns and relationships. All these data manipulations are done with the dtp.py script using the categorical_recoding mapping table.
 
 ![eda_raw_plots_features](https://github.com/user-attachments/assets/a5497a09-d477-480a-bb06-bac52c2593af)
