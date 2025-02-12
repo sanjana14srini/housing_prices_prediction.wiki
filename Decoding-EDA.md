@@ -12,3 +12,4 @@ Based on these two driving factors, I could largely categorize all categorical f
 
 While features in the first bucket are dropped, the ones in the second and third buckets are systematically clubbed to utilize the differing impact they have on the house prices. This kind of clubbing of categories not only helps in strengthening the underlying relationship between the feature and house prices, but also helps with reducing its cardinality. This way, we are making sure to reduce the dimensionality without neglecting to capture important patterns and relationships.
 
+![eda_raw_plots_features](https://github.com/user-attachments/assets/a5497a09-d477-480a-bb06-bac52c2593af)
