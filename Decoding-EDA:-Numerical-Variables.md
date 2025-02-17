@@ -7,7 +7,7 @@ Before generating these plots, I played around with creating some new meaningful
 
 While the YrLastReno feature was create to understand the impact of the latest renovation year on the SalePrice; TotalBath and TotalSF features were created to aggregate the number of baths and total living area of the house itself. Particularly, these aggregated features were created to encapsulate the idea of 'size' of the house within fewer and more meaningful features.
 
-Once this is done, we dive into the EDA plots. A common pattern that we observe across the features that denote year or size of the house tend to have an increasing relationship with the Sale Price, especially turning exponential towards the highest values. We can clearly observe this in the boxplots for TotalSF, GarageYrBuilt and YrlastReno. This is an important insight as it not only shows the positive relationship between these features and the Sale Price, but it also shows the exponential nature in it. 
+Once this is done, we dive into the EDA plots which can be found in eda_plot_numerical_features.png. A common pattern that we observe across the features that denote year or size of the house tend to have an increasing relationship with the Sale Price, especially turning exponential towards the highest values. We can clearly observe this in the boxplots for TotalSF, GarageYrBuilt and YrlastReno. This is an important insight as it not only shows the positive relationship between these features and the Sale Price, but it also shows the exponential nature in it. 
 
 After carefully examining the EDA, we can broadly segregate the features into three piles:
 1. features that have almost no impact on Sale Prices, ex: PoolArea, MoSold, YrSold etc.
