@@ -15,3 +15,5 @@ After carefully examining the EDA, we can broadly segregate the features into th
 3. features that have a definitive impact on the Sale Price, ex: TotalSF, YrlastReno
 
 We keep features from the third pile while, getting rid of features from the second and first pile for the time being. The reason I say time being is because, it is difficult to definitively say if features from the second group will not be useful since we clearly see the impact they have on the Sale Price. The only reason to discard these features for now is because, intuitively features from the 3rd pile are more informative than those in pile two. (Pile 3 features encapsulate the same meaning of size or year that are present in features from pile 2)
+
+![eda_plots_numerical_features](https://github.com/user-attachments/assets/4b89e708-11f5-445f-850c-29f201d4f0a7)
